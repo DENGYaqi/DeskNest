@@ -86,11 +86,35 @@ R 表示行，C 表示列，从左上角的 1 开始计数。DeskNest 先记录�
 .\scripts\package.ps1
 ```
 
-[实现与隐私](docs/architecture.md) · [版本与路线图](CHANGELOG.md) · [参与贡献](CONTRIBUTING.md) · [安全反馈](SECURITY.md) · [创始人](AUTHORS.md)
+[实现与隐私](docs/architecture.md) · [版本与路线图](CHANGELOG.md) · [参与贡献](CONTRIBUTING.md) · [安全反馈](SECURITY.md)
 
-允许商业使用、修改和分发。再分发时请遵守 Apache-2.0 的许可、归属及修改声明要求。
+## 关于作者
+
+<a href="https://github.com/DENGYaqi"><img align="right" src="https://avatars.githubusercontent.com/u/24281553?s=200" alt="GitHub 头像" width="100" height="100"></a>
+
+**[@DENGYaqi](https://github.com/DENGYaqi)** · AI 研发主管，独立开发者
+
+我在法国索邦大学读硕士时主修自然语言处理。现在主要做 AI 工程，关注智能体及其运行环境（Agent Harness）、知识图谱和后端架构。
+
+**DeskNest 的故事，从桌面正中间的一份 PDF 开始。**
+
+我习惯把项目放在左边，表格和资料放在右边。有一次，我只想整理那份 PDF 和一张表格，结果连常用的文件夹也换了位置。于是我做了 DeskNest，让它先记住你的布局。整理前可以预览，整理后也能一键恢复。
+
+**用 AI 让生活更有趣。**
+
+| 平台 | 链接或账号 |
+|---|---|
+| 个人网站 | [dengyaqi.github.io](https://dengyaqi.github.io/zh/) |
+| 技术博客 | [阅读技术文章](https://dengyaqi.github.io/zh/blog/) |
+| GitHub | [公开项目](https://github.com/DENGYaqi?tab=repositories) |
+| 邮箱 | [yaqidengtravail@gmail.com](mailto:yaqidengtravail@gmail.com) |
+| 微信 | `bah_oui_cest_moi` |
+
+欢迎交流技术、开源项目与商业合作。
 
 ---
 
+允许商业使用、修改和分发。再分发时请遵守 Apache-2.0 的许可、归属及修改声明要求。
+
 <p align="center"><strong>先看位置，再决定。想回去时，点一键恢复。</strong></p>
-<p align="center">创始人 <a href="https://github.com/DENGYaqi">@DENGYaqi</a> · <a href="./LICENSE">Apache-2.0</a> · <a href="./NOTICE">NOTICE</a> · <a href="./TRADEMARK.md">Brand</a></p>
+<p align="center"><a href="./AUTHORS.md">项目署名</a> · <a href="./LICENSE">Apache-2.0</a> · <a href="./NOTICE">NOTICE</a> · <a href="./TRADEMARK.md">Brand</a></p>

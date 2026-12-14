@@ -86,11 +86,35 @@ Run in Windows PowerShell from the repository root. The first command compiles a
 .\scripts\package.ps1
 ```
 
-[Architecture and privacy](docs/architecture.md) · [Roadmap](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Founder](AUTHORS.md)
+[Architecture and privacy](docs/architecture.md) · [Roadmap](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
-Commercial use, modification and redistribution are permitted under Apache-2.0. Follow its attribution, licensing and change notice requirements when redistributing.
+## About the Author
+
+<a href="https://github.com/DENGYaqi"><img align="right" src="https://avatars.githubusercontent.com/u/24281553?s=200" alt="GitHub avatar" width="100" height="100"></a>
+
+**[@DENGYaqi](https://github.com/DENGYaqi)** · AI R&D lead and independent developer
+
+I earned my master’s degree at Sorbonne University, where I specialized in natural language processing. I now work on AI agents and their harnesses, knowledge graphs, and backend architecture.
+
+**DeskNest started with a PDF in the middle of my desktop.**
+
+I keep projects on the left and spreadsheets and reference material on the right. One day I tried to tidy up just that PDF and a spreadsheet. Even my most-used folders ended up somewhere else. So I built DeskNest to remember your layout, show you what would move, and let you restore it all in one click.
+
+**Make everyday life more fun with AI.**
+
+| Platform | Link or handle |
+|---|---|
+| Website | [dengyaqi.github.io](https://dengyaqi.github.io/en/) |
+| Tech blog | [Read my articles](https://dengyaqi.github.io/en/blog/) |
+| GitHub | [Public repositories](https://github.com/DENGYaqi?tab=repositories) |
+| Email | [yaqidengtravail@gmail.com](mailto:yaqidengtravail@gmail.com) |
+| WeChat | `bah_oui_cest_moi` |
+
+Get in touch to talk about engineering, open source, or business opportunities.
 
 ---
 
+Commercial use, modification and redistribution are permitted under Apache-2.0. Follow its attribution, licensing and change notice requirements when redistributing.
+
 <p align="center"><strong>Check the destination. Organize when ready. Restore when needed.</strong></p>
-<p align="center">Founded by <a href="https://github.com/DENGYaqi">@DENGYaqi</a> · <a href="./LICENSE">Apache-2.0</a> · <a href="./NOTICE">NOTICE</a> · <a href="./TRADEMARK.md">Brand</a></p>
+<p align="center"><a href="./AUTHORS.md">Credits</a> · <a href="./LICENSE">Apache-2.0</a> · <a href="./NOTICE">NOTICE</a> · <a href="./TRADEMARK.md">Brand</a></p>
