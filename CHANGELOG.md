@@ -1,6 +1,6 @@
 # Release notes · 版本记录
 
-## 1.0.0 · Release candidate / 待发布
+## 1.0.0 · 2026-12-14
 
 - A tray popup in Simplified Chinese, English, Japanese and French. Starts with a layout snapshot and a single Analyze button.
 - File families and connected regions drive suggestions. Preview highlights the original and proposed cells.
@@ -9,9 +9,11 @@
 
 首次公开版本支持四语界面、启动记录、分析预览、按确认优化及连续恢复。安装版和免安装版共用本机历史。暂未提供数字签名。
 
-### Before a stable release
+### Validation · 验证范围
 
-Verify install and uninstall on a clean Windows x64 test profile. Test a real Explorer move and restore there. Keep auto-arrange and mixed-DPI limitations visible. This release candidate is unsigned.
+Windows x64 checks cover 40 layout tests and 25 UI checks in each language. On a disposable Windows Server 2022 VM we verified an MSI install and uninstall, and moved one synthetic icon in Explorer, reloaded history and restored all positions. Mixed-DPI configurations remain unverified. Downloads are unsigned.
+
+在独立 Windows 测试机上完成安装、卸载、单个测试图标移动和历史恢复。未验证多显示器混合缩放。
 
 ### Roadmap · 后续方向
 

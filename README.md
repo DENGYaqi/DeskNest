@@ -15,7 +15,8 @@
   <a href="#start"><img src="./assets/logo/platform.svg" alt="Platform · Windows x64"></a>
   <a href="#start"><img src="./assets/logo/ui.svg" alt="UI · 4 languages"></a>
   <a href="./LICENSE"><img src="./assets/logo/license.svg" alt="License · Apache 2.0"></a>
-  <a href="./CHANGELOG.md"><img src="./assets/logo/target.svg" alt="Target · v1.0.0"></a>
+  <a href="https://github.com/DENGYaqi/DeskNest/actions/workflows/windows.yml"><img src="https://github.com/DENGYaqi/DeskNest/actions/workflows/windows.yml/badge.svg?branch=main" alt="Windows CI"></a>
+  <a href="./CHANGELOG.md"><img src="./assets/logo/version.svg" alt="Version · v1.0.0"></a>
 </p>
 
 <p align="center">
@@ -53,7 +54,7 @@
 
 - **安装版**　运行 [DeskNest-Setup.msi](https://github.com/DENGYaqi/DeskNest/releases/latest/download/DeskNest-Setup.msi)，从开始菜单打开。只为当前用户安装，不创建桌面快捷方式。
 - **免安装版**　直接运行 [DeskNest.exe](https://github.com/DENGYaqi/DeskNest/releases/latest/download/DeskNest.exe)。两版共用本机布局历史。
-- 在 [Releases](https://github.com/DENGYaqi/DeskNest/releases) 核对来源和 `SHA256SUMS.txt`。下载入口在首次正式发布后生效，之前可按下方步骤构建。
+- 在 [Releases](https://github.com/DENGYaqi/DeskNest/releases) 核对来源和 `SHA256SUMS.txt`。当前版本未签名。安装或运行前，请核对文件的 SHA-256。
 
 ## 两个空格是怎么找到的？
 

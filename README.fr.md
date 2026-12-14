@@ -15,7 +15,8 @@
   <a href="#start"><img src="./assets/logo/platform.svg" alt="Platform · Windows x64"></a>
   <a href="#start"><img src="./assets/logo/ui.svg" alt="UI · 4 languages"></a>
   <a href="./LICENSE"><img src="./assets/logo/license.svg" alt="License · Apache 2.0"></a>
-  <a href="./CHANGELOG.md"><img src="./assets/logo/target.svg" alt="Target · v1.0.0"></a>
+  <a href="https://github.com/DENGYaqi/DeskNest/actions/workflows/windows.yml"><img src="https://github.com/DENGYaqi/DeskNest/actions/workflows/windows.yml/badge.svg?branch=main" alt="Windows CI"></a>
+  <a href="./CHANGELOG.md"><img src="./assets/logo/version.svg" alt="Version · v1.0.0"></a>
 </p>
 
 <p align="center">
@@ -53,7 +54,7 @@ Windows x64 et .NET Framework 4.8 sont requis. La langue suit celle du système.
 
 - **Installation** · Lancez [DeskNest-Setup.msi](https://github.com/DENGYaqi/DeskNest/releases/latest/download/DeskNest-Setup.msi), puis ouvrez DeskNest depuis le menu Démarrer. L’installation concerne le seul utilisateur courant et ne crée aucun raccourci sur le bureau.
 - **Version portable** · Exécutez directement [DeskNest.exe](https://github.com/DENGYaqi/DeskNest/releases/latest/download/DeskNest.exe). Les deux versions partagent le même historique local.
-- Vérifiez la provenance et le fichier `SHA256SUMS.txt` dans [Releases](https://github.com/DENGYaqi/DeskNest/releases). Les liens de téléchargement fonctionneront dès la première version stable. En attendant, compilez le projet comme indiqué ci-dessous.
+- Vérifiez la provenance et le fichier `SHA256SUMS.txt` dans [Releases](https://github.com/DENGYaqi/DeskNest/releases). Les fichiers ne sont pas signés. Vérifiez leur empreinte SHA-256 avant de les installer ou de les exécuter.
 
 ## Pourquoi ces deux cases ?
 

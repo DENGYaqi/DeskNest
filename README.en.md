@@ -15,7 +15,8 @@
   <a href="#start"><img src="./assets/logo/platform.svg" alt="Platform · Windows x64"></a>
   <a href="#start"><img src="./assets/logo/ui.svg" alt="UI · 4 languages"></a>
   <a href="./LICENSE"><img src="./assets/logo/license.svg" alt="License · Apache 2.0"></a>
-  <a href="./CHANGELOG.md"><img src="./assets/logo/target.svg" alt="Target · v1.0.0"></a>
+  <a href="https://github.com/DENGYaqi/DeskNest/actions/workflows/windows.yml"><img src="https://github.com/DENGYaqi/DeskNest/actions/workflows/windows.yml/badge.svg?branch=main" alt="Windows CI"></a>
+  <a href="./CHANGELOG.md"><img src="./assets/logo/version.svg" alt="Version · v1.0.0"></a>
 </p>
 
 <p align="center">
@@ -53,7 +54,7 @@ Windows x64 with .NET Framework 4.8. The app follows your system language. Right
 
 - **Installer** · Run [DeskNest-Setup.msi](https://github.com/DENGYaqi/DeskNest/releases/latest/download/DeskNest-Setup.msi) and launch from Start. Installs for the current user without adding a desktop shortcut.
 - **Portable** · Run [DeskNest.exe](https://github.com/DENGYaqi/DeskNest/releases/latest/download/DeskNest.exe) directly. Both builds share local history.
-- Verify the source and `SHA256SUMS.txt` on [Releases](https://github.com/DENGYaqi/DeskNest/releases). Direct downloads become available with the first stable release. Until then, build from source below.
+- Verify the source and `SHA256SUMS.txt` on [Releases](https://github.com/DENGYaqi/DeskNest/releases). The binaries are unsigned. Compare each SHA-256 hash before installing or running.
 
 ## Why these two cells?
 

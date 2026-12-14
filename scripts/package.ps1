@@ -1,6 +1,7 @@
 ﻿[CmdletBinding()]
 param([string]$WixBin)
 $ErrorActionPreference = 'Stop'
+$ProgressPreference = 'SilentlyContinue'
 $root = Split-Path -Parent $PSScriptRoot
 Push-Location -LiteralPath $root
 try {
