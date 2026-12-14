@@ -86,11 +86,35 @@ Ouvrez Windows PowerShell à la racine du dépôt. La première commande compile
 .\scripts\package.ps1
 ```
 
-[Architecture et confidentialité](docs/architecture.md) · [Feuille de route](CHANGELOG.md) · [Contribuer](CONTRIBUTING.md) · [Sécurité](SECURITY.md) · [Création du projet](AUTHORS.md)
+[Architecture et confidentialité](docs/architecture.md) · [Feuille de route](CHANGELOG.md) · [Contribuer](CONTRIBUTING.md) · [Sécurité](SECURITY.md)
 
-L’utilisation commerciale, la modification et la redistribution sont autorisées selon Apache-2.0. Lors de la redistribution, respectez les conditions de licence, d’attribution et de signalement des modifications.
+## À propos de l’auteur
+
+<a href="https://github.com/DENGYaqi"><img align="right" src="https://avatars.githubusercontent.com/u/24281553?s=200" alt="Avatar GitHub" width="100" height="100"></a>
+
+**[@DENGYaqi](https://github.com/DENGYaqi)** · Je dirige la R&D en IA et je développe aussi mes propres logiciels.
+
+J’ai obtenu mon master à Sorbonne Université, avec une spécialisation en traitement automatique des langues. Je travaille sur les agents IA et leurs environnements d’exécution (Agent Harness), les graphes de connaissances et l’architecture des systèmes backend.
+
+**Tout a commencé par un PDF au milieu de mon bureau.**
+
+Je garde mes projets à gauche, mes feuilles de calcul et mes documents de référence à droite. Un jour, j’ai voulu ranger ce PDF et une feuille de calcul. Même mes dossiers habituels ont changé de place. J’ai donc créé DeskNest pour mémoriser la disposition de vos icônes. Vous pouvez prévisualiser les déplacements et retrouver la disposition initiale en un clic.
+
+**Avec l’IA, rendons le quotidien plus amusant.**
+
+| Plateforme | Lien ou identifiant |
+|---|---|
+| Site personnel | [dengyaqi.github.io](https://dengyaqi.github.io/fr/) |
+| Blog technique | [Lire mes articles](https://dengyaqi.github.io/fr/blog/) |
+| GitHub | [Dépôts publics](https://github.com/DENGYaqi?tab=repositories) |
+| E-mail | [yaqidengtravail@gmail.com](mailto:yaqidengtravail@gmail.com) |
+| WeChat | `bah_oui_cest_moi` |
+
+Vous souhaitez échanger sur la technique, l’open source ou une collaboration professionnelle ? Écrivez-moi.
 
 ---
 
+L’utilisation commerciale, la modification et la redistribution sont autorisées selon Apache-2.0. Lors de la redistribution, respectez les conditions de licence, d’attribution et de signalement des modifications.
+
 <p align="center"><strong>Vérifiez les destinations, organisez vos icônes et retrouvez votre bureau en un clic.</strong></p>
-<p align="center">Création du projet <a href="https://github.com/DENGYaqi">@DENGYaqi</a> · <a href="./LICENSE">Apache-2.0</a> · <a href="./NOTICE">NOTICE</a> · <a href="./TRADEMARK.md">Brand</a></p>
+<p align="center"><a href="./AUTHORS.md">Crédits</a> · <a href="./LICENSE">Apache-2.0</a> · <a href="./NOTICE">NOTICE</a> · <a href="./TRADEMARK.md">Brand</a></p>

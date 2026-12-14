@@ -86,11 +86,35 @@ Windows x64 と .NET Framework 4.8 が必要です。初回はシステムの言
 .\scripts\package.ps1
 ```
 
-[仕組みとプライバシー](docs/architecture.md) · [開発予定](CHANGELOG.md) · [開発への参加](CONTRIBUTING.md) · [セキュリティ](SECURITY.md) · [創設者](AUTHORS.md)
+[仕組みとプライバシー](docs/architecture.md) · [開発予定](CHANGELOG.md) · [開発への参加](CONTRIBUTING.md) · [セキュリティ](SECURITY.md)
 
-Apache-2.0 の条件で商用利用、変更、再配布が可能です。再配布時はライセンス、帰属表示、変更通知に関する条件を守ってください。
+## 作者について
+
+<a href="https://github.com/DENGYaqi"><img align="right" src="https://avatars.githubusercontent.com/u/24281553?s=200" alt="GitHub のアバター" width="100" height="100"></a>
+
+**[@DENGYaqi](https://github.com/DENGYaqi)** · AI 研究開発責任者・個人開発者
+
+フランスのソルボンヌ大学の修士課程で自然言語処理を専攻しました。現在は AI エージェントとその実行環境（Agent Harness）、知識グラフ、バックエンドの設計に取り組んでいます。
+
+**DeskNest を作るきっかけは、デスクトップの真ん中にあった PDF ファイルでした。**
+
+私は左側にプロジェクト、右側に表計算ファイルや資料を置いています。ある日、その PDF と表計算ファイルの 2 つだけを整理するつもりが、よく使うフォルダーまで別の場所に移ってしまいました。そこで、いつもの配置を覚えておく DeskNest を作りました。整理する前に移動先を確認でき、元の配置にもワンクリックで戻せます。
+
+**AI で毎日をもっと楽しく。**
+
+| プラットフォーム | リンク・アカウント |
+|---|---|
+| 個人サイト | [dengyaqi.github.io](https://dengyaqi.github.io/ja/) |
+| 技術ブログ | [記事を読む](https://dengyaqi.github.io/ja/blog/) |
+| GitHub | [公開リポジトリ](https://github.com/DENGYaqi?tab=repositories) |
+| メール | [yaqidengtravail@gmail.com](mailto:yaqidengtravail@gmail.com) |
+| WeChat | `bah_oui_cest_moi` |
+
+技術やオープンソースの話題、お仕事のご相談など、お気軽にご連絡ください。
 
 ---
 
+Apache-2.0 の条件で商用利用、変更、再配布が可能です。再配布時はライセンス、帰属表示、変更通知に関する条件を守ってください。
+
 <p align="center"><strong>移動先を確認してから整理。必要なときは元の配置へ。</strong></p>
-<p align="center">創設者 <a href="https://github.com/DENGYaqi">@DENGYaqi</a> · <a href="./LICENSE">Apache-2.0</a> · <a href="./NOTICE">NOTICE</a> · <a href="./TRADEMARK.md">Brand</a></p>
+<p align="center"><a href="./AUTHORS.md">クレジット</a> · <a href="./LICENSE">Apache-2.0</a> · <a href="./NOTICE">NOTICE</a> · <a href="./TRADEMARK.md">Brand</a></p>
