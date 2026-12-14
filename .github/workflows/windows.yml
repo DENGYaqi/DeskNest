@@ -21,3 +21,19 @@ jobs:
       - name: Package MSI
         shell: powershell
         run: ./scripts/package.ps1
+      - name: Verify per-user install and Explorer restore on the disposable VM
+        if: github.repository_id == '1495799579' && github.ref == 'refs/heads/main' && runner.environment == 'github-hosted'
+        shell: powershell
+        env:
+          DESKNEST_TEST_MACHINE: ${{ runner.environment }}
+        run: ./tests/hosted/verify.ps1
+      - uses: actions/upload-artifact@v4
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        with:
+          name: DeskNest-windows-x64
+          retention-days: 7
+          if-no-files-found: error
+          path: |
+            out/DeskNest.exe
+            out/DeskNest-Setup.msi
+            out/SHA256SUMS.txt
