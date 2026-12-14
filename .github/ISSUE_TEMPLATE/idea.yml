@@ -1,0 +1,14 @@
+name: Feature request · 功能建议
+description: Describe the outcome you need.
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to do? · 你希望解决什么问题？
+      description: Use fictitious filenames only. 请勿提交真实桌面资料。
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example · 举例说明

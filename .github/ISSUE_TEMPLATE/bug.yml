@@ -1,0 +1,28 @@
+name: Bug report · 问题反馈
+description: Report a reproducible problem without sharing your layout or real filenames.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请使用虚构文件名。请勿提交真实桌面、路径、布局历史或账户信息。
+        Use invented names. Never attach real desktop images, paths, account details or layout history.
+  - type: input
+    id: env
+    attributes:
+      label: Windows / app version · 系统与应用版本
+      placeholder: Windows 11 x64, v1.0.0, 150%, 1 monitor
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps · 复现步骤
+      description: Use mock coordinates and filenames. Include mode and auto-arrange setting.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior · 期望与实际结果
+    validations:
+      required: true
