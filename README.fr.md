@@ -27,7 +27,7 @@
 
 <p align="center">
   <img src="./assets/demo/layout.gif" width="920" alt="Démonstration sur un bureau simulé. Deux icônes changent de place, les dix autres restent en place. Vous pouvez ensuite rétablir la disposition.">
-  <br><sub>Démonstration sur un bureau simulé. Deux icônes changent de place, les dix autres restent en place. Vous pouvez ensuite rétablir la disposition.</sub>
+  <br><sub>Organiser</sub>
 </p>
 
 Vos projets sont à gauche, vos tableaux à droite. Un PDF fraîchement téléchargé apparaît au beau milieu du bureau. **DeskNest** cherche une place libre dans vos groupes existants.

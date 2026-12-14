@@ -27,7 +27,7 @@
 
 <p align="center">
   <img src="./assets/demo/layout.gif" width="920" alt="Simulated desktop · Analyze, organize and restore. Two icons move. Ten stay put.">
-  <br><sub>Simulated desktop · Analyze, organize and restore. Two icons move. Ten stay put.</sub>
+  <br><sub>Organize</sub>
 </p>
 
 Projects on the left, spreadsheets on the right, and a new PDF in the middle of your wallpaper. **DeskNest** looks for an empty spot in the groups you already use.
